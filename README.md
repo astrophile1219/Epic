@@ -137,11 +137,13 @@ They are won by:
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/astrophile1219/Epic/tree/master/0018-4sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/astrophile1219/Epic/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/astrophile1219/Epic/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/astrophile1219/Epic/tree/master/0018-4sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/astrophile1219/Epic/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
@@ -152,4 +154,8 @@ They are won by:
 |  |
 | ------- |
 | [1068-product-sales-analysis-i](https://github.com/astrophile1219/Epic/tree/master/1068-product-sales-analysis-i) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/astrophile1219/Epic/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
