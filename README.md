@@ -145,6 +145,7 @@ They are won by:
 | ------- |
 | [0018-4sum](https://github.com/astrophile1219/Epic/tree/master/0018-4sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/astrophile1219/Epic/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0876-middle-of-the-linked-list](https://github.com/astrophile1219/Epic/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -158,4 +159,8 @@ They are won by:
 |  |
 | ------- |
 | [0018-4sum](https://github.com/astrophile1219/Epic/tree/master/0018-4sum) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/astrophile1219/Epic/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
