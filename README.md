@@ -145,6 +145,7 @@ They are won by:
 | ------- |
 | [0018-4sum](https://github.com/astrophile1219/Epic/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/astrophile1219/Epic/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0086-partition-list](https://github.com/astrophile1219/Epic/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/astrophile1219/Epic/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/astrophile1219/Epic/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0876-middle-of-the-linked-list](https://github.com/astrophile1219/Epic/tree/master/0876-middle-of-the-linked-list) |
@@ -166,6 +167,7 @@ They are won by:
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/astrophile1219/Epic/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/astrophile1219/Epic/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0086-partition-list](https://github.com/astrophile1219/Epic/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/astrophile1219/Epic/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/astrophile1219/Epic/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/astrophile1219/Epic/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
