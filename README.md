@@ -166,6 +166,7 @@ They are won by:
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/astrophile1219/Epic/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0024-swap-nodes-in-pairs](https://github.com/astrophile1219/Epic/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/astrophile1219/Epic/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/astrophile1219/Epic/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/astrophile1219/Epic/tree/master/0141-linked-list-cycle) |
@@ -183,4 +184,8 @@ They are won by:
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/astrophile1219/Epic/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Recursion
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/astrophile1219/Epic/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
