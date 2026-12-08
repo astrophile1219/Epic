@@ -144,6 +144,7 @@ They are won by:
 |  |
 | ------- |
 | [0018-4sum](https://github.com/astrophile1219/Epic/tree/master/0018-4sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/astrophile1219/Epic/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/astrophile1219/Epic/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/astrophile1219/Epic/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0876-middle-of-the-linked-list](https://github.com/astrophile1219/Epic/tree/master/0876-middle-of-the-linked-list) |
@@ -163,6 +164,7 @@ They are won by:
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/astrophile1219/Epic/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/astrophile1219/Epic/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/astrophile1219/Epic/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
