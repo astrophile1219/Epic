@@ -10,21 +10,22 @@
  */
 class Solution {
     public ListNode reverseBetween(ListNode head, int left, int right) {
-        if (left == right) return head;
+        if (head == null || left == right) return head;
         ListNode dummy = new ListNode();
         dummy.next = head;
         ListNode prev = dummy;
 
-        for (int i = 0; i < left-1; i++) {
+        for (int i = 0; i < left; i++) {
+            dummy = prev;
             prev = prev.next;
         }
-        ListNode current = prev.next;
         for (int i = 0; i < right - left; i++) {
-            ListNode temp = current.next;
-            current.next = temp.next;
-            temp.next = prev.next;
-            prev.next = temp;
+            ListNode temp = prev.next;
+            prev.next = temp.next;
+            temp.next = dummy.next;
+            dummy.next = temp;
         }
-        return dummy.next;
+        if (left == 1) return dummy.next; 
+        return head;
     }
 }
