@@ -10,9 +10,6 @@
  */
 class Solution {
     public void reorderList(ListNode head) {
-        if (head == null || head.next == null)
-            return;
-
         ListNode fast = head;
         ListNode slow = head;
 
@@ -21,27 +18,21 @@ class Solution {
             slow = slow.next;
         }
         ListNode curr = slow.next;
-
         while (curr != null && curr.next != null) {
-            ListNode next = curr.next;
-
-            curr.next = next.next;
-            next.next = slow.next;
-            slow.next = next;
+            ListNode temp = curr.next;
+            curr.next = temp.next;
+            temp.next = slow.next;
+            slow.next = temp;
         }
-
         ListNode first = head;
         ListNode second = slow.next;
         slow.next = null;
-
         while (second != null) {
-            ListNode next = second.next;
-
+            ListNode temp = second.next;
             second.next = first.next;
             first.next = second;
-
             first = second.next;
-            second = next;
+            second = temp;
         }
     }
 }
